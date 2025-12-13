@@ -1,5 +1,4 @@
 import "./globals.css";
-import { VisualEditsMessenger } from "orchids-visual-edits";
 
 export const metadata = {
   title: "Sistema de Autenticacion",
@@ -11,7 +10,6 @@ export default function RootLayout({ children }) {
     <html lang="es">
       <body>
         {children}
-        <VisualEditsMessenger />
       </body>
     </html>
   );
